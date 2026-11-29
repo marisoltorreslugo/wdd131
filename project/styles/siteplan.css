@@ -186,6 +186,12 @@ footer {
   margin-top: 30px;
 }
 
+.figma p {
+margin-top: 10px;
+margin-bottom: 0;
+text-align: center;
+}
+
 footer p{
   margin-bottom: 6px;
 }
