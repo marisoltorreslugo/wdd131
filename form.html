@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+  <meta name="description"
+    content="WDD 131 – Dynamic Web Fundamentals | Marisol Torres Lugo | Review form">
+  <meta name="author" content="Marisol Torres Lugo">
+  <title>Review form</title>
+  <link rel="stylesheet" href="styles/form.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+  <script src="scripts/form.js" defer></script>
+  <script src="scripts/getdates.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Product Review</h1>
+  </header>
+  <main>
+    <form method="get" action="review.html" class="wf">
+      
+      <label>Product Name
+        <select name="subject" required id="productName" name="productName" required>
+            <option value="" disabled selected>Choose a Product...</option>
+        </select>
+      </label>
+      <fieldset class="rafting-group">
+        <legend>Overral Rating</legend>
+
+        <div class="stars">
+          <input type="radio" id="fivestar" name="stars" value="5" aria-label="5 stars" required><label for="fivestar"></label>
+          <input type="radio" id="fourstar" name="stars" value="4" aria-label="4 stars" required><label for="fourstar"></label>
+          <input type="radio" id="threestar" name="stars" value="3" aria-label="3 stars" required><label for="threestar"></label>
+          <input type="radio" id="twostar" name="stars" value="2" aria-label="2 stars" required><label for="twostar"></label>
+          <input type="radio" id="onestar" name="stars" value="1" aria-label="1 stars" required><label for="onestar"></label>
+        </div>
+      </fieldset>
+      
+
+      <label>Date of Installation <input type="date" name="installationDate" id="installationDate" required></label>
+
+      <div>Which features did you find useful in the product?<span>(Check all that apply)</span></div>
+      <div class="group">
+        <label class="label-ratio"><input type="checkbox" name="durability" id="durability" value="yes">Durability</label>
+        <label class="label-ratio"><input type="checkbox" name="easeOfUse" id="easeOfUse" value="yes">Ease of Use</label>
+        <label class="label-ratio"><input type="checkbox" name="performace" id="performace" value="yes">Performace</label>
+        <label class="label-ratio"><input type="checkbox" name="design" id="design" value="yes">Design</label>
+      </div>
+
+      
+      <label>Written Review <span class="optional">(Optional)</span> <textarea rows="4" placeholder="" name="writtenReview" id=""writtenReview></textarea></label>
+      <label>User Name <span class="optional">(Optional)</span> <input type="text" name="userName" id=""writtenRevuserNameiew></label>
+
+      <input type="submit" value="Post Review">
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy;<span id="currentyear"></span> | Marisol Torres Lugo | Mexico City</p>
+    <p id="lastModified"></p>
+  </footer>
+  
+</body>
+</html>
