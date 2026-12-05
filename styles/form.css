@@ -105,6 +105,20 @@ main {
   border-bottom: solid 8px green;
 }
 
+.required {
+  color: #da2a03;
+  font-weight: 600;
+  font-size: 1.2rem;
+  font-family: var(--header-font);
+}
+
+.requires-note {
+  margin-top: 30px;
+  font-family: var(--header-font);
+  font-size: .8rem;
+  color: #363636;
+}
+
 .wf .optional {
   color: #014797;
 }

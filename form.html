@@ -21,15 +21,16 @@
     <h1>Product Review</h1>
   </header>
   <main>
+    <p class="requires-note">Fields marked with <span class="required">*</span> are required.</p>
     <form method="get" action="review.html" class="wf">   
-      <label>Product Name
+      <label>Product Name <span class="required">*</span>
         <select id="productName" name="productName" required>
             <option value="" disabled selected>Select a Product ...</option>
         </select>
       </label>
 
       <fieldset class="rafting-group">
-        <legend>Overall Rating</legend>
+        <legend>Overall Rating <span class="required">*</span></legend>
 
         <div class="stars">
           <input type="radio" id="fivestar" name="stars" value="5" required><label for="fivestar"><span class="visually-hidden">5 stars</span></label>
@@ -41,7 +42,7 @@
       </fieldset>
       
 
-      <label>Date of Installation <input type="date" name="installationDate" id="installationDate" required></label>
+      <label>Date of Installation <span class="required">*</span><input type="date" name="installationDate" id="installationDate" required></label>
 
       <div>Which features did you find useful in the product?<span>(Check all that apply)</span></div>
       <div class="group">
