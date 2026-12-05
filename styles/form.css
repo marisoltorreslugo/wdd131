@@ -23,7 +23,7 @@ header h1{
 main {
     padding: 0 2%;
     min-height: 20rem;
-    background-color: #ececec;
+    background-color: #f6f6f6;
 }
 
 .wf label {
@@ -154,7 +154,7 @@ div.stars {
 }
 
 .stars > label {
-	color: #705500;
+	color: #014797;
 	width: 30px;
 	height: 30px;
 	font-size: 2rem;
