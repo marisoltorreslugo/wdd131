@@ -1,0 +1,9 @@
+@media (min-width: 768px) {
+  .reference-card {
+    padding: var(--spacing-xl);
+  }
+
+  .reference-card h2 {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,88 @@
+@media (min-width: 768px) {
+  .hero {
+    min-height: 500px;
+  }
+
+  .hero h1 {
+    font-size: 3.5rem;
+  }
+
+  .hero p{
+    font-size: 1.125rem;
+  }
+
+  .hero-actions {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .hero-actions .btn {
+    width: auto;
+    max-width: none;
+  }
+
+  .continents-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: var(--spacing-md);
+  }
+
+  .continent-card {
+    padding: var(--spacing-lg) var(--spacing-sm);
+  }
+
+  .continent-card img {
+    width: 85px;
+    height: 85px;
+  }
+
+  .continent-card span {
+    font-size: .875rem;
+  }
+
+  .featured-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--spacing-lg);
+  }
+
+  .country-card {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  .country-card-image {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .country-card-content {
+    padding: var(--spacing-lg);
+  }
+
+  .country-card-title {
+    font-size: 1.25rem;
+  }
+
+  .continent-card .btn {
+    margin-top: auto;
+  }
+  .quiz-icon {
+    width: 80px;
+    height: 80px;
+  }
+
+  .quiz-section h2 {
+    font-size: 2.25rem;
+  }
+
+  .quiz-subtitle {
+    font-size: 1.25rem;
+  }
+
+  .quiz-description {
+    font-size: 1.125rem;
+  }
+
+  .quiz-link {
+    min-width: 180px;
+  }
+}

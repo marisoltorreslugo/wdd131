@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Countries | Around the World</title>
+  <meta name="description"
+    content="Explore the countries around the world and discover their capitals, languages, flags, cultures, and fascinating facts.">
+  <meta name="author" content="Marisol Torres Lugo">  
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles/main.css">  
+  <link rel="stylesheet" href="styles/main-large.css">
+  <link rel="stylesheet" href="styles/countries.css">
+  <link rel="stylesheet" href="styles/countries-large.css">
+
+  <script src="../scripts/getdates.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/countries.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand">
+        <img src="images/logo-around-the-world.webp" alt="Around the world Logo" width="60" height="60">
+
+        <div class="brand-text">
+          <span class="brand-name">Around the World</span>
+          <span class="brand-tagline">Discover the World</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <img src="images/icons/bars.svg" alt="" class="menu-icon" width="24" height="24">
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <ul>
+          <li>
+            <a href="index.html">Home</a>
+          </li>
+          <li>
+            <a href="countries.html" class="all-countries-link" aria-current="page">Explore Countries</a>
+          </li>
+          <li>
+            <a href="quiz.html">Quiz</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-heading" aria-labelledby="page-title">
+      <div class="container page-heading-content">
+        <img src="images/icons/earth-color.png" alt="" width="64" height="64">
+
+        <h1 id="page-title">Explore Countries</h1>
+        <p>Discover countries, cultures, and fascinating facts from around the world</p>
+      </div>
+    </section>
+
+    <section class="countries-section" aria-label="Country exploration">
+      <div class="container">
+        <div class="countries-filters">
+
+          <div class="filter-group">
+            <label for="country-search">
+              Search countries
+            </label>
+            <input type="search" id="country-search" name="country-search" placeholder="Search by country name...">
+          </div>
+
+          <div class="filter-group">
+            <label for="continent-filter">Continent</label>
+            <select name="continent" id="continent-filter">
+              <option value="all">All Continents</option>
+              <option value="North America">North America</option>
+              <option value="South America">South America</option>
+              <option value="Europe">Europe</option>
+              <option value="Asia">Asia</option>
+              <option value="Africa">Africa</option>
+              <option value="Oceania">Oceania</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="countries-toolbar">
+          <p id="countries-count" aria-live="polite">Showing 0 countries</p>
+
+          <label class="favorites-filter">
+            <input type="checkbox" id="favorites-filter">
+            Favorites only
+          </label>
+        </div>
+
+        <div class="countries-grid" id="countries-grid"></div>
+
+      </div>
+    </section>
+  </main>
+
+  <dialog id="country-dialog" class="country-dialog" aria-labelledby="country-dialog-title">
+    <div class="dialog-header">
+      <div>
+        <h2 id="country-dialog-title"></h2>
+        <p id="country-dialog-continent"></p>
+      </div>
+
+      <button
+      type="button"
+      id="close-country-dialog"
+      class="dialog-close-button"
+      aria-label="Close country details"
+      >
+      <img src="images/icons/xmark.svg" alt="" width="24" height="24">
+    </button>
+    </div>
+
+    <div id="country-dialog-content"></div>
+
+    <div class="dialog-footer">
+      <button
+        type="button"
+        id="close-country-details"
+        class="btn btn-primary"
+      >
+        Close
+      </button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="index.html" class="brand">
+          <img src="images/logo-around-the-world.webp" alt="Around the world logo" width="50" height="50" loading="lazy">
+
+          <div class="brand-text">
+            <span class="brand-name">Around the World</span>
+            <span class="brand-tagline">Discover the World</span>
+          </div>
+        </a>
+
+        <nav class="footer-navigation" aria-label="Footer navigation">
+          <ul>
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="countries.html" class="all-countries-link">Explore Countries</a>
+            </li>
+            <li>
+              <a href="quiz.html">Quiz</a>
+            </li>
+            <li>
+              <a href="references.html">References</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentyear"></span> Around the World | Marisol Torres Lugo</p>
+        <p>WDD 131 — Dynamic Web Fundamentals</p>
+        <p id="lastModified"></p>
+      </div>
+
+    </div>    
+  </footer>
+  
+</body>
+</html>

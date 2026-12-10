@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geography Quiz | Around the World</title>
+  <meta name="description"
+    content="Test your geography knowledge with an interactive quiz about countries, capitals, continents and fascinating facts from around the world.">
+  <meta name="author" content="Marisol Torres Lugo">  
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles/main.css">  
+  <link rel="stylesheet" href="styles/main-large.css">
+  <link rel="stylesheet" href="styles/quiz.css">
+  <link rel="stylesheet" href="styles/quiz-large.css">
+
+  <script src="../scripts/getdates.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/quiz.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand">
+        <img src="images/logo-around-the-world.webp" alt="Around the world Logo" width="60" height="60">
+
+        <div class="brand-text">
+          <span class="brand-name">Around the World</span>
+          <span class="brand-tagline">Discover the World</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <img src="images/icons/bars.svg" alt="" class="menu-icon" width="24" height="24">
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <ul>
+          <li>
+            <a href="index.html">Home</a>
+          </li>
+          <li>
+            <a href="countries.html" class="all-countries-link">Explore Countries</a>
+          </li>
+          <li>
+            <a href="quiz.html" aria-current="page">Quiz</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-heading" aria-labelledby="page-title">
+      <div class="container page-heading-content">
+        <img src="images/icons/brain2.png" alt="" width="64" height="64">
+
+        <h1 id="page-title">Geography Quiz</h1>
+        <p>How well do you know the world? Test your knowledge of countries, capitals, flags, and cultures.</p>
+      </div>
+
+    </section>
+
+    <section class="quiz-section" aria-label="Geography quiz">
+      <div class="container quiz-container">
+        <div class="quiz-statistics">
+          <div class="stat-card">
+            <img src="images/icons/target.png" alt="" class="stat-icon" width="32" height="32">
+
+            <p class="stat-label">Current Score</p>
+            <p class="stat-value" id="current-score">0 / 10</p>
+          </div>
+
+          <div class="stat-card">
+            <img src="images/icons/chart.png" alt="" class="stat-icon" width="32" height="32">
+
+            <p class="stat-label">Progress</p>
+            <p class="stat-value" id="quiz-progress">0%</p>
+          </div>
+
+          <div class="stat-card">
+            <img src="images/icons/trophy.png" alt="" class="stat-icon" width="32" height="32">
+
+            <p class="stat-label">Best Score</p>
+            <p class="stat-value" id="best-score">0 / 10</p>
+          </div>
+
+        </div>
+
+        <div class="quiz-card" id="quiz-card">
+          <div class="quiz-card-header">
+            <p class="question-counter" id="question-counter"></p>
+            <span class="question-category" id="question-category"></span>
+          </div>
+
+          <progress class="quiz-progress-bar" id="quiz-progress-bar" value="0" max="10" aria-label="Quiz progress"></progress>
+
+          <form id="quiz-form" class="quiz-form">
+            <fieldset class="question-fieldset">
+              <legend class="question-text" id="question-text" tabindex="-1"></legend>
+
+              <div class="answer-options" id="answer-options"></div>
+            </fieldset>
+
+            <div class="answer-feedback" id="answer-feedback" role="status" aria-live="polite"></div>
+
+            <div class="quiz-actions">
+              <button type="submit" class="btn btn-primary" id="check-answer">Check Answer</button>
+              <button type="button" class="btn btn-primary" id="next-question" hidden>Next Question</button>
+            </div>
+          </form>
+
+        </div>
+
+        <section class="quiz-results" id="quiz-results" aria-labelledby="results-title" hidden>
+          <img src="images/icons/trophy.png" alt="" class="results-icon" width="64" height="64">
+          <h2 id="results-title" tabindex="-1">Quiz Completed!</h2>
+
+          <p class="results-message" id="results-message"></p>
+
+          <div class="results-score-circle" id="results-score-circle">
+            <div class="results-score-content">
+              <p class="results-percentage" id="results-percentage"></p>
+              <p class="results-score-label">Your Score</p>
+            </div>
+          </div>
+
+          <div class="results-summary">
+            <div class="result-stat result-correct">
+              <span aria-hidden="true">✓</span>
+              <p class="result-value" id="correct-answers"></p>
+              <p class="result-label">Correct Answers</p>
+            </div>
+
+            <div class="result-stat result-incorrect">
+              <span aria-hidden="true">✕</span>
+              <p class="result-value" id="incorrect-answers"></p>
+              <p class="result-label">Incorrect Answers</p>
+            </div>
+
+          </div>
+
+          <div class="results-actions">
+            <button type="button" class="btn btn-primary" id="restart-quiz">Try Again</button>
+            <a href="countries.html" class="btn btn-secondary all-countries-link">Explore Countries</a>
+          </div>
+        </section>
+
+      </div>
+    </section>
+
+    
+  </main>  
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="index.html" class="brand">
+          <img src="images/logo-around-the-world.webp" alt="Around the world logo" width="50" height="50" loading="lazy">
+
+          <div class="brand-text">
+            <span class="brand-name">Around the World</span>
+            <span class="brand-tagline">Discover the World</span>
+          </div>
+        </a>
+
+        <nav class="footer-navigation" aria-label="Footer navigation">
+          <ul>
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="countries.html" class="all-countries-link">Explore Countries</a>
+            </li>
+            <li>
+              <a href="quiz.html">Quiz</a>
+            </li>
+            <li>
+              <a href="references.html">References</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentyear"></span> Around the World | Marisol Torres Lugo</p>
+        <p>WDD 131 — Dynamic Web Fundamentals</p>
+        <p id="lastModified"></p>
+      </div>
+
+    </div>    
+  </footer>
+  
+</body>
+</html>

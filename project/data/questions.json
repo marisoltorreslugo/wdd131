@@ -1,0 +1,392 @@
+[
+  {
+    "id": 1,
+    "category": "Capitals",
+    "question": "What is the capital of Japan?",
+    "options": [
+      "Beijing",
+      "Tokyo",
+      "Seoul",
+      "Bangkok"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tokyo is the capital of Japan and one of the largest metropolitan areas in the world."
+  },
+  {
+    "id": 2,
+    "category": "Continents",
+    "question": "Which continent is Brazil located in?",
+    "options": [
+      "North America",
+      "Europe",
+      "South America",
+      "Africa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Brazil is located in South America and is the largest country on the continent."
+  },
+  {
+    "id": 3,
+    "category": "Landmarks",
+    "question": "Which country is home to the Eiffel Tower?",
+    "options": [
+      "France",
+      "Australia",
+      "Mexico",
+      "Japan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Eiffel Tower is located in Paris, France, and was built for the 1889 World's Fair."
+  },
+  {
+    "id": 4,
+    "category": "Languages",
+    "question": "What is the official language of Brazil?",
+    "options": [
+      "Spanish",
+      "French",
+      "English",
+      "Portuguese"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Portuguese is the official language of Brazil."
+  },
+  {
+    "id": 5,
+    "category": "Capitals",
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Canberra",
+      "Melbourne",
+      "Perth"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Canberra is the capital of Australia, although Sydney and Melbourne are larger cities."
+  },
+  {
+    "id": 6,
+    "category": "Currency",
+    "question": "What currency is used in Mexico?",
+    "options": [
+      "Euro",
+      "Japanese Yen",
+      "Mexican Peso",
+      "Brazilian Real"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Mexican Peso (MXN) is the official currency of Mexico."
+  },
+  {
+    "id": 7,
+    "category": "Landmarks",
+    "question": "In which country can you visit the Great Pyramid of Giza?",
+    "options": [
+      "Egypt",
+      "Mexico",
+      "France",
+      "Australia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Great Pyramid of Giza is located in Egypt and is the only surviving wonder of the ancient world."
+  },
+  {
+    "id": 8,
+    "category": "Continents",
+    "question": "Which continent is Mexico located in?",
+    "options": [
+      "South America",
+      "Europe",
+      "Asia",
+      "North America"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mexico is located in North America, along with countries such as Canada and the United States."
+  },
+  {
+    "id": 9,
+    "category": "Capitals",
+    "question": "What is the capital of Egypt?",
+    "options": [
+      "Alexandria",
+      "Cairo",
+      "Luxor",
+      "Giza"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cairo is the capital of Egypt and is located along the Nile River."
+  },
+  {
+    "id": 10,
+    "category": "Fun Facts",
+    "question": "Which country is home to the Great Barrier Reef?",
+    "options": [
+      "Japan",
+      "Brazil",
+      "Australia",
+      "France"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Australia is home to the Great Barrier Reef, the largest coral reef system in the world."
+  },
+  {
+    "id": 11,
+    "category": "Capitals",
+    "question": "What is the capital of Canada?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa",
+      "Montreal"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ottawa is the capital of Canada."
+  },
+  {
+    "id": 12,
+    "category": "Flags",
+    "question": "Which country has a maple leaf on its national flag?",
+    "options": [
+      "Canada",
+      "Peru",
+      "Italy",
+      "Greece"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Canada's flag features a red maple leaf."
+  },
+  {
+    "id": 13,
+    "category": "Landmarks",
+    "question": "In which country is Machu Picchu located?",
+    "options": [
+      "Chile",
+      "Brazil",
+      "Argentina",
+      "Peru"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Machu Picchu is an Inca site in Peru."
+  },
+  {
+    "id": 14,
+    "category": "Capitals",
+    "question": "What is the capital of Argentina?",
+    "options": [
+      "Lima",
+      "Buenos Aires",
+      "Santiago",
+      "Bogotá"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Buenos Aires is the capital of Argentina."
+  },
+  {
+    "id": 15,
+    "category": "Landmarks",
+    "question": "Which country is home to the Colosseum?",
+    "options": [
+      "Italy",
+      "Germany",
+      "Spain",
+      "France"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Colosseum is located in Rome, Italy."
+  },
+  {
+    "id": 16,
+    "category": "Currency",
+    "question": "Which currency is used in Germany?",
+    "options": [
+      "Swiss Franc",
+      "US Dollar",
+      "Euro",
+      "Japanese Yen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Germany uses the Euro (EUR)."
+  },
+  {
+    "id": 17,
+    "category": "Culture",
+    "question": "Where did the ancient Olympic Games originate?",
+    "options": [
+      "France",
+      "Greece",
+      "China",
+      "Egypt"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The ancient Olympic Games originated in Greece."
+  },
+  {
+    "id": 18,
+    "category": "Landmarks",
+    "question": "In which country is the Taj Mahal located?",
+    "options": [
+      "Thailand",
+      "Japan",
+      "China",
+      "India"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The Taj Mahal is located in Agra, India."
+  },
+  {
+    "id": 19,
+    "category": "Languages",
+    "question": "Which language is associated with Hangul?",
+    "options": [
+      "Korean",
+      "Thai",
+      "Greek",
+      "Italian"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hangul is the Korean writing system."
+  },
+  {
+    "id": 20,
+    "category": "Capitals",
+    "question": "What is the capital of Thailand?",
+    "options": [
+      "Seoul",
+      "Beijing",
+      "Bangkok",
+      "Tokyo"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bangkok is the capital of Thailand."
+  },
+  {
+    "id": 21,
+    "category": "Landmarks",
+    "question": "Which country is home to Mount Kilimanjaro?",
+    "options": [
+      "Kenya",
+      "Tanzania",
+      "Morocco",
+      "Egypt"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mount Kilimanjaro is located in Tanzania."
+  },
+  {
+    "id": 22,
+    "category": "Continents",
+    "question": "Which continent is Morocco located in?",
+    "options": [
+      "Europe",
+      "Asia",
+      "Oceania",
+      "Africa"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Morocco is located in Africa."
+  },
+  {
+    "id": 23,
+    "category": "Capitals",
+    "question": "What is the capital of Kenya?",
+    "options": [
+      "Nairobi",
+      "Rabat",
+      "Cairo",
+      "Dodoma"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nairobi is the capital of Kenya."
+  },
+  {
+    "id": 24,
+    "category": "Fun Facts",
+    "question": "Which country is home to the flightless kiwi bird?",
+    "options": [
+      "Fiji",
+      "Tonga",
+      "New Zealand",
+      "Samoa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The kiwi is a native bird of New Zealand."
+  },
+  {
+    "id": 25,
+    "category": "Capitals",
+    "question": "What is the capital of Fiji?",
+    "options": [
+      "Apia",
+      "Suva",
+      "Wellington",
+      "Canberra"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Suva is the capital of Fiji."
+  },
+  {
+    "id": 26,
+    "category": "Continents",
+    "question": "Which continent or region is Samoa part of?",
+    "options": [
+      "Europe",
+      "Africa",
+      "Asia",
+      "Oceania"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Samoa is a Pacific island country in Oceania."
+  },
+  {
+    "id": 27,
+    "category": "Flags",
+    "question": "Which country has a red circle on a white national flag?",
+    "options": [
+      "Japan",
+      "Brazil",
+      "Mexico",
+      "Australia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Japan's flag features a red circle on a white background."
+  },
+  {
+    "id": 28,
+    "category": "Currency",
+    "question": "What currency is used in Costa Rica?",
+    "options": [
+      "Euro",
+      "Cuban Peso",
+      "Costa Rican Colón",
+      "Indian Rupee"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Costa Rica uses the Costa Rican Colón (CRC)."
+  },
+  {
+    "id": 29,
+    "category": "Fun Facts",
+    "question": "Which country contains the Atacama Desert?",
+    "options": [
+      "Colombia",
+      "Chile",
+      "Cuba",
+      "Germany"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Atacama Desert lies mainly in northern Chile."
+  },
+  {
+    "id": 30,
+    "category": "Culture",
+    "question": "Which country is known for the ancient Terracotta Army?",
+    "options": [
+      "India",
+      "Thailand",
+      "South Korea",
+      "China"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The Terracotta Army was created for China's first emperor."
+  }
+]

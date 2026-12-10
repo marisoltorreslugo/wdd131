@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "category": "Capitals",
+    "question": "What is the capital of Japan?",
+    "options": [
+      "Beijing",
+      "Tokyo",
+      "Seoul",
+      "Bangkok"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tokyo is the capital of Japan and one of the largest metropolitan areas in the world."
+  },
+  {
+    "id": 2,
+    "category": "Continents",
+    "question": "Which continent is Brazil located in?",
+    "options": [
+      "North America",
+      "Europe",
+      "South America",
+      "Africa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Brazil is located in South America and is the largest country on the continent."
+  },
+  {
+    "id": 3,
+    "category": "Landmarks",
+    "question": "Which country is home to the Eiffel Tower?",
+    "options": [
+      "France",
+      "Australia",
+      "Mexico",
+      "Japan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Eiffel Tower is located in Paris, France, and was built for the 1889 World's Fair."
+  },
+  {
+    "id": 4,
+    "category": "Languages",
+    "question": "What is the official language of Brazil?",
+    "options": [
+      "Spanish",
+      "French",
+      "English",
+      "Portuguese"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Portuguese is the official language of Brazil."
+  },
+  {
+    "id": 5,
+    "category": "Capitals",
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Canberra",
+      "Melbourne",
+      "Perth"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Canberra is the capital of Australia, although Sydney and Melbourne are larger cities."
+  },
+  {
+    "id": 6,
+    "category": "Currency",
+    "question": "What currency is used in Mexico?",
+    "options": [
+      "Euro",
+      "Japanese Yen",
+      "Mexican Peso",
+      "Brazilian Real"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Mexican Peso (MXN) is the official currency of Mexico."
+  },
+  {
+    "id": 7,
+    "category": "Landmarks",
+    "question": "In which country can you visit the Great Pyramid of Giza?",
+    "options": [
+      "Egypt",
+      "Mexico",
+      "France",
+      "Australia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Great Pyramid of Giza is located in Egypt and is the only surviving wonder of the ancient world."
+  },
+  {
+    "id": 8,
+    "category": "Continents",
+    "question": "Which continent is Mexico located in?",
+    "options": [
+      "South America",
+      "Europe",
+      "Asia",
+      "North America"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mexico is located in North America, along with countries such as Canada and the United States."
+  },
+  {
+    "id": 9,
+    "category": "Capitals",
+    "question": "What is the capital of Egypt?",
+    "options": [
+      "Alexandria",
+      "Cairo",
+      "Luxor",
+      "Giza"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cairo is the capital of Egypt and is located along the Nile River."
+  },
+  {
+    "id": 10,
+    "category": "Fun Facts",
+    "question": "Which country is home to the Great Barrier Reef?",
+    "options": [
+      "Japan",
+      "Brazil",
+      "Australia",
+      "France"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Australia is home to the Great Barrier Reef, the largest coral reef system in the world."
+  }
+]

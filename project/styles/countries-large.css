@@ -1,0 +1,39 @@
+@media (min-width: 768px) {
+  .countries-filters {
+    grid-template-columns: 2fr 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .countries-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dialog-header {
+    padding: var(--spacing-xl);
+  }
+
+  .dialog-header h2 {
+    font-size: 2rem;
+  }
+
+  .dialog-body {
+    padding: var(--spacing-xl);
+  }
+
+  .dialog-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0 var(--spacing-xl) var(--spacing-xl);
+  }
+
+  .dialog-footer .btn {
+    width: auto;
+    min-width: 140px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .countries-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

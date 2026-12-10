@@ -1,0 +1,655 @@
+[
+  {
+    "id": "mexico",
+    "name": "Mexico",
+    "continent": "North America",
+    "capital": "Mexico City",
+    "flag": "🇲🇽",
+    "image": "images/countries/mexico.webp",
+    "imageAlt": "The pyramid of Chichen Itza in Mexico",
+    "languages": [
+      "Spanish",
+      "Indigenous languages"
+    ],
+    "currency": "Mexican Peso (MXN)",
+    "description": "Mexico is known for its ancient civilizations, colorful traditions, diverse landscapes, and rich cuisine.",
+    "landmarks": [
+      "Chichen Itza",
+      "Teotihuacan",
+      "Palacio de Bellas Artes"
+    ],
+    "funFact": "Mexico is home to 68 national Indigenous language groups.",
+    "featured": true
+  },
+  {
+    "id": "brazil",
+    "name": "Brazil",
+    "continent": "South America",
+    "capital": "Brasilia",
+    "flag": "🇧🇷",
+    "image": "images/countries/brazil.webp",
+    "imageAlt": "Christ the Redeemer overlooking Rio de Janeiro",
+    "languages": [
+      "Portuguese"
+    ],
+    "currency": "Brazilian Real (BRL)",
+    "description": "Brazil is famous for its tropical rainforests, beautiful beaches, music, and colorful festivals.",
+    "landmarks": [
+      "Christ the Redeemer",
+      "Iguazu Falls",
+      "Amazon Rainforest"
+    ],
+    "funFact": "Brazil is the largest country in South America.",
+    "featured": false
+  },
+  {
+    "id": "france",
+    "name": "France",
+    "continent": "Europe",
+    "capital": "Paris",
+    "flag": "🇫🇷",
+    "image": "images/countries/france.webp",
+    "imageAlt": "The Eiffel Tower in Paris",
+    "languages": [
+      "French"
+    ],
+    "currency": "Euro (EUR)",
+    "description": "France is celebrated for its art, architecture, fashion, history, and gastronomy.",
+    "landmarks": [
+      "Eiffel Tower",
+      "Louvre Museum",
+      "Palace of Versailles"
+    ],
+    "funFact": "The Eiffel Tower was built for the 1889 World's Fair.",
+    "featured": true
+  },
+  {
+    "id": "japan",
+    "name": "Japan",
+    "continent": "Asia",
+    "capital": "Tokyo",
+    "flag": "🇯🇵",
+    "image": "images/countries/japan.webp",
+    "imageAlt": "Mount Fuji and the Chureito Pagoda in Japan",
+    "languages": [
+      "Japanese"
+    ],
+    "currency": "Japanese Yen (JPY)",
+    "description": "Japan combines ancient traditions, beautiful natural landscapes, and modern technology.",
+    "landmarks": [
+      "Mount Fuji",
+      "Fushimi Inari Shrine",
+      "Tokyo Tower"
+    ],
+    "funFact": "Japan consists of thousands of islands.",
+    "featured": true
+  },
+  {
+    "id": "egypt",
+    "name": "Egypt",
+    "continent": "Africa",
+    "capital": "Cairo",
+    "flag": "🇪🇬",
+    "image": "images/countries/egypt.webp",
+    "imageAlt": "The ancient pyramids of Giza in Egypt",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Egyptian Pound (EGP)",
+    "description": "Egypt is famous for its ancient civilization, monumental temples, pyramids, and the Nile River.",
+    "landmarks": [
+      "Pyramids of Giza",
+      "Great Sphinx",
+      "Karnak Temple"
+    ],
+    "funFact": "The Great Pyramid of Giza is the only surviving Wonder of the Ancient World.",
+    "featured": false
+  },
+  {
+    "id": "australia",
+    "name": "Australia",
+    "continent": "Oceania",
+    "capital": "Canberra",
+    "flag": "🇦🇺",
+    "image": "images/countries/australia.webp",
+    "imageAlt": "The Sydney Opera House beside Sydney Harbour",
+    "languages": [
+      "English"
+    ],
+    "currency": "Australian Dollar (AUD)",
+    "description": "Australia is known for its unique wildlife, coastal cities, vast deserts, and spectacular natural wonders.",
+    "landmarks": [
+      "Sydney Opera House",
+      "Great Barrier Reef",
+      "Uluru"
+    ],
+    "funFact": "Australia is home to the Great Barrier Reef, the world's largest coral reef system.",
+    "featured": false
+  },
+  {
+    "id": "canada",
+    "name": "Canada",
+    "continent": "North America",
+    "capital": "Ottawa",
+    "flag": "🇨🇦",
+    "image": "images/countries/canada.webp",
+    "imageAlt": "Niagara Falls on the Canadian border",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "currency": "Canadian Dollar (CAD)",
+    "description": "Canada is known for its forests, lakes, mountains, and multicultural cities.",
+    "landmarks": [
+      "Niagara Falls",
+      "Banff National Park",
+      "CN Tower"
+    ],
+    "funFact": "Canada has the longest coastline of any country.",
+    "featured": false
+  },
+  {
+    "id": "united-states",
+    "name": "United States",
+    "continent": "North America",
+    "capital": "Washington, D.C.",
+    "flag": "🇺🇸",
+    "image": "images/countries/united-states.webp",
+    "imageAlt": "The Statue of Liberty in New York",
+    "languages": [
+      "English"
+    ],
+    "currency": "US Dollar (USD)",
+    "description": "The United States features diverse landscapes, large cities, and many national parks.",
+    "landmarks": [
+      "Statue of Liberty",
+      "Grand Canyon",
+      "Yellowstone National Park"
+    ],
+    "funFact": "Yellowstone was established as a national park in 1872.",
+    "featured": false
+  },
+  {
+    "id": "costa-rica",
+    "name": "Costa Rica",
+    "continent": "North America",
+    "capital": "San José",
+    "flag": "🇨🇷",
+    "image": "images/countries/costa-rica.webp",
+    "imageAlt": "Arenal Volcano in Costa Rica",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Costa Rican Colón (CRC)",
+    "description": "Costa Rica is known for tropical forests, wildlife, and conservation.",
+    "landmarks": [
+      "Arenal Volcano",
+      "Monteverde Cloud Forest",
+      "Manuel Antonio National Park"
+    ],
+    "funFact": "Costa Rica abolished its army in 1948.",
+    "featured": false
+  },
+  {
+    "id": "cuba",
+    "name": "Cuba",
+    "continent": "North America",
+    "capital": "Havana",
+    "flag": "🇨🇺",
+    "image": "images/countries/cuba.webp",
+    "imageAlt": "Colorful buildings in Old Havana",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Cuban Peso (CUP)",
+    "description": "Cuba is a Caribbean island country known for music, architecture, and beaches.",
+    "landmarks": [
+      "Old Havana",
+      "Viñales Valley",
+      "El Morro Castle"
+    ],
+    "funFact": "Old Havana is a UNESCO World Heritage Site.",
+    "featured": false
+  },
+  {
+    "id": "argentina",
+    "name": "Argentina",
+    "continent": "South America",
+    "capital": "Buenos Aires",
+    "flag": "🇦🇷",
+    "image": "images/countries/argentina.webp",
+    "imageAlt": "Perito Moreno Glacier in Patagonia",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Argentine Peso (ARS)",
+    "description": "Argentina features the Andes, Patagonia, tango, and extensive grasslands.",
+    "landmarks": [
+      "Perito Moreno Glacier",
+      "Iguazu Falls",
+      "Obelisk of Buenos Aires"
+    ],
+    "funFact": "Aconcagua is the highest mountain in the Americas.",
+    "featured": false
+  },
+  {
+    "id": "peru",
+    "name": "Peru",
+    "continent": "South America",
+    "capital": "Lima",
+    "flag": "🇵🇪",
+    "image": "images/countries/peru.webp",
+    "imageAlt": "Machu Picchu in the Andes",
+    "languages": [
+      "Spanish",
+      "Quechua",
+      "Aymara"
+    ],
+    "currency": "Peruvian Sol (PEN)",
+    "description": "Peru is known for its archaeological heritage, mountains, and diverse cuisine.",
+    "landmarks": [
+      "Machu Picchu",
+      "Nazca Lines",
+      "Lake Titicaca"
+    ],
+    "funFact": "Machu Picchu was built by the Inca civilization.",
+    "featured": false
+  },
+  {
+    "id": "chile",
+    "name": "Chile",
+    "continent": "South America",
+    "capital": "Santiago",
+    "flag": "🇨🇱",
+    "image": "images/countries/chile.webp",
+    "imageAlt": "Mountains in Torres del Paine National Park",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Chilean Peso (CLP)",
+    "description": "Chile stretches along the Pacific coast and features deserts, mountains, and glaciers.",
+    "landmarks": [
+      "Atacama Desert",
+      "Torres del Paine",
+      "Rapa Nui"
+    ],
+    "funFact": "The Atacama Desert is among the driest places on Earth.",
+    "featured": false
+  },
+  {
+    "id": "colombia",
+    "name": "Colombia",
+    "continent": "South America",
+    "capital": "Bogotá",
+    "flag": "🇨🇴",
+    "image": "images/countries/colombia.webp",
+    "imageAlt": "Colorful streets in Cartagena",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Colombian Peso (COP)",
+    "description": "Colombia is known for coffee, biodiversity, music, and historic cities.",
+    "landmarks": [
+      "Cartagena Old Town",
+      "Cocora Valley",
+      "Gold Museum"
+    ],
+    "funFact": "Colombia has coastlines on both the Pacific Ocean and Caribbean Sea.",
+    "featured": false
+  },
+  {
+    "id": "italy",
+    "name": "Italy",
+    "continent": "Europe",
+    "capital": "Rome",
+    "flag": "🇮🇹",
+    "image": "images/countries/italy.webp",
+    "imageAlt": "The Colosseum in Rome",
+    "languages": [
+      "Italian"
+    ],
+    "currency": "Euro (EUR)",
+    "description": "Italy is celebrated for art, architecture, cuisine, and ancient history.",
+    "landmarks": [
+      "Colosseum",
+      "Leaning Tower of Pisa",
+      "Venice Grand Canal"
+    ],
+    "funFact": "The Colosseum was built during the Roman Empire.",
+    "featured": false
+  },
+  {
+    "id": "spain",
+    "name": "Spain",
+    "continent": "Europe",
+    "capital": "Madrid",
+    "flag": "🇪🇸",
+    "image": "images/countries/spain.webp",
+    "imageAlt": "The Sagrada Familia in Barcelona",
+    "languages": [
+      "Spanish",
+      "Catalan",
+      "Galician",
+      "Basque"
+    ],
+    "currency": "Euro (EUR)",
+    "description": "Spain is known for its regional cultures, historic architecture, and Mediterranean landscapes.",
+    "landmarks": [
+      "Sagrada Familia",
+      "Alhambra",
+      "Park Güell"
+    ],
+    "funFact": "The Alhambra is located in Granada.",
+    "featured": false
+  },
+  {
+    "id": "germany",
+    "name": "Germany",
+    "continent": "Europe",
+    "capital": "Berlin",
+    "flag": "🇩🇪",
+    "image": "images/countries/germany.webp",
+    "imageAlt": "The Brandenburg Gate in Berlin",
+    "languages": [
+      "German"
+    ],
+    "currency": "Euro (EUR)",
+    "description": "Germany features historic towns, forests, castles, and a rich musical heritage.",
+    "landmarks": [
+      "Brandenburg Gate",
+      "Neuschwanstein Castle",
+      "Cologne Cathedral"
+    ],
+    "funFact": "The Brandenburg Gate became a symbol of German reunification.",
+    "featured": false
+  },
+  {
+    "id": "greece",
+    "name": "Greece",
+    "continent": "Europe",
+    "capital": "Athens",
+    "flag": "🇬🇷",
+    "image": "images/countries/greece.webp",
+    "imageAlt": "The Parthenon on the Acropolis of Athens",
+    "languages": [
+      "Greek"
+    ],
+    "currency": "Euro (EUR)",
+    "description": "Greece is known for ancient history, islands, and Mediterranean culture.",
+    "landmarks": [
+      "Acropolis of Athens",
+      "Meteora",
+      "Santorini"
+    ],
+    "funFact": "The ancient Olympic Games originated in Greece.",
+    "featured": false
+  },
+  {
+    "id": "china",
+    "name": "China",
+    "continent": "Asia",
+    "capital": "Beijing",
+    "flag": "🇨🇳",
+    "image": "images/countries/china.webp",
+    "imageAlt": "The Great Wall of China",
+    "languages": [
+      "Mandarin Chinese",
+      "Other Chinese languages"
+    ],
+    "currency": "Chinese Yuan (CNY)",
+    "description": "China has a long history, varied landscapes, and distinctive regional traditions.",
+    "landmarks": [
+      "Great Wall of China",
+      "Forbidden City",
+      "Terracotta Army"
+    ],
+    "funFact": "The Terracotta Army was created for China's first emperor.",
+    "featured": false
+  },
+  {
+    "id": "india",
+    "name": "India",
+    "continent": "Asia",
+    "capital": "New Delhi",
+    "flag": "🇮🇳",
+    "image": "images/countries/india.webp",
+    "imageAlt": "The Taj Mahal in Agra",
+    "languages": [
+      "Hindi",
+      "English",
+      "Other regional languages"
+    ],
+    "currency": "Indian Rupee (INR)",
+    "description": "India is known for its linguistic diversity, historic monuments, and varied landscapes.",
+    "landmarks": [
+      "Taj Mahal",
+      "Red Fort",
+      "Gateway of India"
+    ],
+    "funFact": "The Taj Mahal was commissioned by Shah Jahan.",
+    "featured": false
+  },
+  {
+    "id": "south-korea",
+    "name": "South Korea",
+    "continent": "Asia",
+    "capital": "Seoul",
+    "flag": "🇰🇷",
+    "image": "images/countries/south-korea.webp",
+    "imageAlt": "Gyeongbokgung Palace in Seoul",
+    "languages": [
+      "Korean"
+    ],
+    "currency": "South Korean Won (KRW)",
+    "description": "South Korea combines historic palaces, mountain landscapes, and contemporary popular culture.",
+    "landmarks": [
+      "Gyeongbokgung Palace",
+      "N Seoul Tower",
+      "Jeju Island"
+    ],
+    "funFact": "Hangul was introduced in the fifteenth century.",
+    "featured": false
+  },
+  {
+    "id": "thailand",
+    "name": "Thailand",
+    "continent": "Asia",
+    "capital": "Bangkok",
+    "flag": "🇹🇭",
+    "image": "images/countries/thailand.webp",
+    "imageAlt": "Wat Arun temple in Bangkok",
+    "languages": [
+      "Thai"
+    ],
+    "currency": "Thai Baht (THB)",
+    "description": "Thailand is known for Buddhist temples, tropical beaches, and distinctive cuisine.",
+    "landmarks": [
+      "Grand Palace",
+      "Wat Arun",
+      "Ayutthaya"
+    ],
+    "funFact": "Thailand was formerly known as Siam.",
+    "featured": false
+  },
+  {
+    "id": "kenya",
+    "name": "Kenya",
+    "continent": "Africa",
+    "capital": "Nairobi",
+    "flag": "🇰🇪",
+    "image": "images/countries/kenya.webp",
+    "imageAlt": "Wildlife in the Maasai Mara",
+    "languages": [
+      "Swahili",
+      "English"
+    ],
+    "currency": "Kenyan Shilling (KES)",
+    "description": "Kenya features savannas, mountains, wildlife reserves, and coastal landscapes.",
+    "landmarks": [
+      "Maasai Mara",
+      "Mount Kenya",
+      "Lake Nakuru"
+    ],
+    "funFact": "Mount Kenya is the second-highest mountain in Africa.",
+    "featured": false
+  },
+  {
+    "id": "morocco",
+    "name": "Morocco",
+    "continent": "Africa",
+    "capital": "Rabat",
+    "flag": "🇲🇦",
+    "image": "images/countries/morocco.webp",
+    "imageAlt": "The historic fortified village of Ait Benhaddou",
+    "languages": [
+      "Arabic",
+      "Amazigh"
+    ],
+    "currency": "Moroccan Dirham (MAD)",
+    "description": "Morocco is known for historic medinas, mountain ranges, and desert landscapes.",
+    "landmarks": [
+      "Hassan II Mosque",
+      "Ait Benhaddou",
+      "Jemaa el-Fnaa"
+    ],
+    "funFact": "Morocco has coastlines on the Atlantic Ocean and Mediterranean Sea.",
+    "featured": false
+  },
+  {
+    "id": "south-africa",
+    "name": "South Africa",
+    "continent": "Africa",
+    "capital": "Pretoria (executive); Cape Town (legislative); Bloemfontein (judicial)",
+    "flag": "🇿🇦",
+    "image": "images/countries/south-africa.webp",
+    "imageAlt": "Table Mountain overlooking Cape Town",
+    "languages": [
+      "Zulu",
+      "Xhosa",
+      "Afrikaans",
+      "English",
+      "Other official languages"
+    ],
+    "currency": "South African Rand (ZAR)",
+    "description": "South Africa features diverse cultures, wildlife reserves, mountains, and coastal cities.",
+    "landmarks": [
+      "Table Mountain",
+      "Kruger National Park",
+      "Robben Island"
+    ],
+    "funFact": "South Africa has three traditional capital cities.",
+    "featured": false
+  },
+  {
+    "id": "tanzania",
+    "name": "Tanzania",
+    "continent": "Africa",
+    "capital": "Dodoma",
+    "flag": "🇹🇿",
+    "image": "images/countries/tanzania.webp",
+    "imageAlt": "Mount Kilimanjaro in Tanzania",
+    "languages": [
+      "Swahili",
+      "English"
+    ],
+    "currency": "Tanzanian Shilling (TZS)",
+    "description": "Tanzania is known for wildlife, mountain landscapes, and the islands of Zanzibar.",
+    "landmarks": [
+      "Mount Kilimanjaro",
+      "Serengeti National Park",
+      "Ngorongoro Crater"
+    ],
+    "funFact": "Mount Kilimanjaro is Africa's highest mountain.",
+    "featured": false
+  },
+  {
+    "id": "new-zealand",
+    "name": "New Zealand",
+    "continent": "Oceania",
+    "capital": "Wellington",
+    "flag": "🇳🇿",
+    "image": "images/countries/new-zealand.webp",
+    "imageAlt": "Milford Sound in New Zealand",
+    "languages": [
+      "English",
+      "Māori",
+      "New Zealand Sign Language"
+    ],
+    "currency": "New Zealand Dollar (NZD)",
+    "description": "New Zealand features mountains, fjords, volcanic landscapes, and Māori heritage.",
+    "landmarks": [
+      "Milford Sound",
+      "Tongariro National Park",
+      "Aoraki / Mount Cook"
+    ],
+    "funFact": "New Zealand is home to the flightless kiwi bird.",
+    "featured": false
+  },
+  {
+    "id": "fiji",
+    "name": "Fiji",
+    "continent": "Oceania",
+    "capital": "Suva",
+    "flag": "🇫🇯",
+    "image": "images/countries/fiji.webp",
+    "imageAlt": "Tropical coastline in the Mamanuca Islands",
+    "languages": [
+      "English",
+      "Fijian",
+      "Fiji Hindi"
+    ],
+    "currency": "Fijian Dollar (FJD)",
+    "description": "Fiji is known for tropical islands, coral reefs, and Pacific Island traditions.",
+    "landmarks": [
+      "Garden of the Sleeping Giant",
+      "Sigatoka Sand Dunes",
+      "Mamanuca Islands"
+    ],
+    "funFact": "Fiji consists of more than 300 islands.",
+    "featured": false
+  },
+  {
+    "id": "samoa",
+    "name": "Samoa",
+    "continent": "Oceania",
+    "capital": "Apia",
+    "flag": "🇼🇸",
+    "image": "images/countries/samoa.webp",
+    "imageAlt": "To Sua Ocean Trench in Samoa",
+    "languages": [
+      "Samoan",
+      "English"
+    ],
+    "currency": "Samoan Tala (WST)",
+    "description": "Samoa features volcanic islands, tropical forests, and Polynesian cultural traditions.",
+    "landmarks": [
+      "To Sua Ocean Trench",
+      "Alofaaga Blowholes",
+      "Robert Louis Stevenson Museum"
+    ],
+    "funFact": "Samoa became independent in 1962.",
+    "featured": false
+  },
+  {
+    "id": "tonga",
+    "name": "Tonga",
+    "continent": "Oceania",
+    "capital": "Nukuʻalofa",
+    "flag": "🇹🇴",
+    "image": "images/countries/tonga.webp",
+    "imageAlt": "Haʻamonga ʻa Maui stone monument in Tonga",
+    "languages": [
+      "Tongan",
+      "English"
+    ],
+    "currency": "Tongan Paʻanga (TOP)",
+    "description": "Tonga is a Pacific island kingdom known for Polynesian traditions and marine life.",
+    "landmarks": [
+      "Haʻamonga ʻa Maui",
+      "Mapu ʻa Vaea Blowholes",
+      "Royal Palace"
+    ],
+    "funFact": "Tonga is a constitutional monarchy.",
+    "featured": false
+  }
+]

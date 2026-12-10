@@ -1,0 +1,116 @@
+[
+  {
+    "id": "mexico",
+    "name": "Mexico",
+    "continent": "North America",
+    "capital": "Mexico City",
+    "flag": "🇲🇽",
+    "image": "images/countries/mexico.webp",
+    "imageAlt": "The pyramid of Chichen Itza in Mexico",
+    "languages": ["Spanish", "Indigenous languages"],
+    "currency": "Mexican Peso (MXN)",
+    "description": "Mexico is known for its ancient civilizations, colorful traditions, diverse landscapes, and rich cuisine.",
+    "landmarks": [
+      "Chichen Itza",
+      "Teotihuacan",
+      "Palacio de Bellas Artes"
+    ],
+    "funFact": "Mexico is home to 68 national Indigenous language groups.",
+    "featured": true
+  },
+  {
+    "id": "brazil",
+    "name": "Brazil",
+    "continent": "South America",
+    "capital": "Brasilia",
+    "flag": "🇧🇷",
+    "image": "images/countries/brazil.webp",
+    "imageAlt": "Christ the Redeemer overlooking Rio de Janeiro",
+    "languages": ["Portuguese"],
+    "currency": "Brazilian Real (BRL)",
+    "description": "Brazil is famous for its tropical rainforests, beautiful beaches, music, and colorful festivals.",
+    "landmarks": [
+      "Christ the Redeemer",
+      "Iguazu Falls",
+      "Amazon Rainforest"
+    ],
+    "funFact": "Brazil is the largest country in South America.",
+    "featured": false
+  },
+  {
+    "id": "france",
+    "name": "France",
+    "continent": "Europe",
+    "capital": "Paris",
+    "flag": "🇫🇷",
+    "image": "images/countries/france.webp",
+    "imageAlt": "The Eiffel Tower in Paris",
+    "languages": ["French"],
+    "currency": "Euro (EUR)",
+    "description": "France is celebrated for its art, architecture, fashion, history, and gastronomy.",
+    "landmarks": [
+      "Eiffel Tower",
+      "Louvre Museum",
+      "Palace of Versailles"
+    ],
+    "funFact": "The Eiffel Tower was built for the 1889 World's Fair.",
+    "featured": true
+  },
+  {
+    "id": "japan",
+    "name": "Japan",
+    "continent": "Asia",
+    "capital": "Tokyo",
+    "flag": "🇯🇵",
+    "image": "images/countries/japan.webp",
+    "imageAlt": "Mount Fuji and the Chureito Pagoda in Japan",
+    "languages": ["Japanese"],
+    "currency": "Japanese Yen (JPY)",
+    "description": "Japan combines ancient traditions, beautiful natural landscapes, and modern technology.",
+    "landmarks": [
+      "Mount Fuji",
+      "Fushimi Inari Shrine",
+      "Tokyo Tower"
+    ],
+    "funFact": "Japan consists of thousands of islands.",
+    "featured": true
+  },
+  {
+    "id": "egypt",
+    "name": "Egypt",
+    "continent": "Africa",
+    "capital": "Cairo",
+    "flag": "🇪🇬",
+    "image": "images/countries/egypt.webp",
+    "imageAlt": "The ancient pyramids of Giza in Egypt",
+    "languages": ["Arabic"],
+    "currency": "Egyptian Pound (EGP)",
+    "description": "Egypt is famous for its ancient civilization, monumental temples, pyramids, and the Nile River.",
+    "landmarks": [
+      "Pyramids of Giza",
+      "Great Sphinx",
+      "Karnak Temple"
+    ],
+    "funFact": "The Great Pyramid of Giza is the only surviving Wonder of the Ancient World.",
+    "featured": false
+  },
+  {
+    "id": "australia",
+    "name": "Australia",
+    "continent": "Oceania",
+    "capital": "Canberra",
+    "flag": "🇦🇺",
+    "image": "images/countries/australia.webp",
+    "imageAlt": "The Sydney Opera House beside Sydney Harbour",
+    "languages": ["English"],
+    "currency": "Australian Dollar (AUD)",
+    "description": "Australia is known for its unique wildlife, coastal cities, vast deserts, and spectacular natural wonders.",
+    "landmarks": [
+      "Sydney Opera House",
+      "Great Barrier Reef",
+      "Uluru"
+    ],
+    "funFact": "Australia is home to the Great Barrier Reef, the world's largest coral reef system.",
+    "featured": false
+  }
+]

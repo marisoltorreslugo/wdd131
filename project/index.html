@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WDD 131 – Dynamic Web Fundamentals - Marisol Torres Lugo</title>
+  <meta name="description"
+    content="WDD 131 – Dynamic Web Fundamentals | Marisol Torres Lugo | Website Project">
+  <meta name="author" content="Marisol Torres Lugo">  
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles/main.css">  
+  <link rel="stylesheet" href="styles/main-large.css">
+  <link rel="stylesheet" href="styles/home.css">
+  <link rel="stylesheet" href="styles/home-large.css">
+
+  <script src="../scripts/getdates.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/home.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand">
+        <img src="images/logo-around-the-world.webp" alt="Around the world Logo" width="60" height="60">
+
+        <div class="brand-text">
+          <span class="brand-name">Around the World</span>
+          <span class="brand-tagline">Discover the World</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <img src="images/icons/bars.svg" alt="" class="menu-icon" width="24" height="24">
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <ul>
+          <li>
+            <a href="index.html" aria-current="page">Home</a>
+          </li>
+          <li>
+            <a href="countries.html" class="all-countries-link">Explore Countries</a>
+          </li>
+          <li>
+            <a href="quiz.html">Quiz</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero-picture">
+        <source media="(min-width: 1024px)" srcset="images/hero-desktop.webp">
+          <source media="(min-width: 768px)" srcset="images/hero-tablet.webp">
+        <img src="images/hero-mobile.webp" alt="" class="hero-image" width="768" height="1024" fetchpriority="high">
+      </picture>
+
+      <div class="container hero-content">
+        <h1 id="hero-title">Discover the World</h1>
+        <p>Explore fascinating countries, discover different cultures, and test your knowledge of our amazing planet.</p>
+
+        <div class="hero-actions">
+          <a href="countries.html" class="btn btn-primary all-countries-link">Explore Countries</a>
+          <a href="quiz.html" class="btn btn-outline">Take the Quiz</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="continents-section" aria-labelledby="continents-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="continents-title">Explore by Continent</h2>
+          <p>Choose a continent and discover its amazing countries.</p>
+        </div>
+
+        <div class="continents-grid" id="continents-grid"></div>
+      </div>
+    </section>
+
+    <section class="featured-section" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="featured-title">Featured Countries</h2>
+
+          <p>Discover some of the most fascinating destinations around the world.</p>
+        </div>
+
+        <div class="featured-grid" id="featured-grid"></div>
+
+        <div class="featured-actions">
+          <a href="countries.html" class="btn btn-primary all-countries-link">
+            View All Countries
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="quiz-title">
+      <div class="container quiz-content">
+        <img src="images/icons/earth.png" alt="" width="64" height="64" loading="lazy">
+        <h2 id="quiz-title">Test your Knowledge</h2>
+        
+        <p class="quiz-subtitle">How well do you know the world?</p>
+
+        <p class="quiz-description">Challenge yourself with fun geography questions and discover how much you know about countries, capitals, flags, and cultures</p>
+
+        <a href="quiz.html" class="btn btn-primary quiz-link">
+          Start Quiz
+          <img src="images/icons/arrow-right.png" alt="" width="20" height="20">
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="index.html" class="brand">
+          <img src="images/logo-around-the-world.webp" alt="Around the world logo" width="50" height="50" loading="lazy">
+
+          <div class="brand-text">
+            <span class="brand-name">Around the World</span>
+            <span class="brand-tagline">Discover the World</span>
+          </div>
+        </a>
+
+        <nav class="footer-navigation" aria-label="Footer navigation">
+          <ul>
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="countries.html" class="all-countries-link">Explore Countries</a>
+            </li>
+            <li>
+              <a href="quiz.html">Quiz</a>
+            </li>
+            <li>
+              <a href="references.html">References</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentyear"></span> Around the World | Marisol Torres Lugo</p>
+        <p>WDD 131 — Dynamic Web Fundamentals</p>
+        <p id="lastModified"></p>
+      </div>
+
+    </div>    
+  </footer>
+  
+</body>
+</html>

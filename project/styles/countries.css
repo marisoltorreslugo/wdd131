@@ -1,0 +1,331 @@
+.countries-section {
+  padding-block: var(--spacing-xxl);
+}
+
+.countries-filters {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.filter-group label {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.filter-group input,
+.filter-group select {
+  width: 100%;
+  min-height: 48px;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-text-muted);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.filter-group input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.countries-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+#countries-count {
+  margin: 0;
+  font-size: .875rem;
+  color: var(--color-text-muted);
+}
+
+.favorites-filter {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  min-height: 44px;
+  font-size: .875rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  cursor: pointer;
+}
+
+.favorites-filter input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+
+.countries-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-lg);
+}
+
+.country-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+
+.country-card-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.country-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-lg);
+}
+
+.country-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-sm);
+}
+
+.country-card-title {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--color-primary);
+}
+
+.country-card-continent {
+  margin: 0;
+  font-size: .875rem;
+  color: var(--color-text-muted);
+}
+
+.country-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  padding-block: var(--spacing-md);
+  border-top: 1px solid var(--color-border);
+}
+
+.country-card-info p {
+  margin: 0;
+  font-size: .875rem;
+}
+
+.country-details-button {
+  width: 100%;
+  margin-top: auto;
+}
+
+.favorite-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  padding: var(--spacing-sm);
+  border: none;
+  border-radius: 50%;
+  background-color: transparent;
+}
+
+.favorite-button:hover {
+  background-color: var(--color-background-soft);
+}
+
+.favorite-button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.favorite-button img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.favorite-button[aria-pressed="true"] {
+  background-color: var(--color-background);
+}
+
+.countries-empty {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-md);
+  min-height: 260px;
+  padding: var(--spacing-xl);
+  text-align: center;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.countries-empty img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.countries-empty h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.countries-empty p {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.country-dialog {
+  width: calc(100% - 2rem);
+  max-width: 650px;
+  max-height: 90vh;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  overflow-y: auto;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .25);
+}
+
+.country-dialog::backdrop {
+  background-color: rgba(12, 30, 45, .75);
+}
+
+.dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.dialog-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--color-surface);
+}
+
+.dialog-header p {
+  margin: var(--spacing-xs) 0 0;
+}
+
+.dialog-close-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: var(--spacing-sm);
+  background-color: transparent;
+  border: none;
+  border-radius: var(--radius-sm);
+}
+
+.dialog-close-button img {
+  width: 24px;
+  height: 24px;
+}
+
+.dialog-close-button:hover {
+  background-color: rgba(255, 255, 255, .15);
+}
+
+.dialog-close-button:focus-visible {
+  outline: 2px solid var(--color-surface);
+  outline-offset: 2px;
+}
+
+.dialog-country-image {
+  width: 100%;
+  aspect-ratio: 16 /9;
+  object-fit: cover;
+}
+
+.dialog-body {
+  display: grid;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-lg);
+}
+
+.dialog-section h3 {
+  margin: 0 0 var(--spacing-sm);
+  font-size: 1.125rem;
+}
+
+.dialog-section p {
+  margin: 0;
+}
+
+.dialog-facts {
+  display: grid;
+  gap: var(--spacing-sm);
+}
+
+.dialog-landmarks {
+  margin: 0;
+  padding-left: var(--spacing-lg);
+}
+
+.dialog-landmarks li {
+  margin-bottom: var(--spacing-xs);
+}
+
+.dialog-fun-fact {
+  padding: var(--spacing-md);
+  background-color: var(--color-background);
+  border-left: 4px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+}
+
+.dialog-fun-fact h3 {
+  margin: 0 0 var(--spacing-sm);
+}
+
+.dialog-fun-fact p {
+  margin: 0;
+}
+
+.dialog-footer {
+  padding: 0 var(--spacing-lg) var(--spacing-lg);
+}
+
+.dialog-footer .btn {
+  width: 100%;
+}
+

@@ -1,0 +1,250 @@
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 420px;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  text-align: center;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  /* position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+  pointer-events: none; */
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(12, 30, 45, 0.65);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding-block: var(--spacing-xxl);
+}
+
+.hero h1{
+  margin: 0 0 var(--spacing-md);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-surface);
+}
+
+.hero p{
+  max-width: 600px;
+  margin: 0 auto var(--spacing-xl);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.hero-actions .btn {
+  width: 100%;
+  max-width: 260px;
+}
+
+.hero-picture {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.continents-section {
+  padding-block: var(--spacing-xxl);
+}
+
+.continents-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--spacing-sm);
+}
+
+.continent-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-xs);
+  background-color:  var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-primary);
+  text-decoration: none;
+  text-align: center;
+  transition: background-color .2s ease, 
+              border-color .2s ease,
+              transform .2 ease;
+}
+
+.continent-card img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+.continent-card span {
+  font-size: .75rem;
+  font-weight: 600;
+}
+
+.continent-card:hover {
+  background-color: var(--color-background);
+  border-color: var(--color-accent);
+  transform: translateY(-4px);
+}
+
+.continent-card:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+
+.featured-section {
+  padding-block: var(--spacing-xxl);
+  background-color: var(--color-surface);
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-md);
+}
+
+.country-card {
+  display:grid;
+  grid-template-columns: 40% 1fr;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.country-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.country-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  min-width: 0;
+}
+
+.country-card-title {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.country-flag {
+  font-size: 1.5rem;
+}
+
+.contry-card-continent {
+  margin: 0;
+  font-size: .875rem;
+  color: var(--color-text-muted);
+}
+
+.country-card-capital {
+  margin: 0;
+  font-size: .875rem;
+}
+
+.country-card .btn {
+  width: 100%;
+  margin-top: auto;
+  padding: var(--spacing-sm);
+}
+
+.featured-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--spacing-xl);
+}
+
+.quiz-section {
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  padding-block: var(--spacing-xxl);
+  text-align: center;
+}
+
+.quiz-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xl);
+  max-width: 800px;
+}
+
+.quiz-icon {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.quiz-section h2 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: var(--color-surface);
+}
+
+.quiz-subtitle {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.quiz-description {
+  max-width: 600px;
+  margin: 0;
+  color: var(--color-background);
+  line-height: 1.7;
+}
+
+.quiz-link {
+  min-width: 160px;
+  margin-top: var(--spacing-sm);
+  border-color: var(--color-surface);
+}
+
+.quiz-arrow {
+  width: 20px;
+  height: 20px;
+}
