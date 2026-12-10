@@ -66,7 +66,7 @@ function createCountryCard(country) {
 
         <button
           type="button"
-          class="btn btn-primary country-details-button"
+          class="atw-btn atw-btn-primary country-details-button"
           data-country="${country.id}"
         >
           View Details

@@ -325,7 +325,7 @@
   padding: 0 var(--spacing-lg) var(--spacing-lg);
 }
 
-.dialog-footer .btn {
+.dialog-footer .atw-btn {
   width: 100%;
 }
 
