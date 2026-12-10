@@ -102,7 +102,7 @@ function createCountryCard(country) {
 
         <a
           href="countries.html"
-          class="atw-btn atw-btn-primary country-link"
+          class="button button-primary country-link"
           data-country="${country.id}"
           aria-label="Explore ${country.name}"
         >

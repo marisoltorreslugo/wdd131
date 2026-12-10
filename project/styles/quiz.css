@@ -152,15 +152,15 @@
   gap: var(--spacing-md);
 }
 
-.quiz-actions .atw-btn {
+.quiz-actions .button {
   width: 100%;
 }
 
-.quiz-actions .atw-btn[hidden] {
+.quiz-actions .button[hidden] {
   display: none;
 }
 
-.quiz-actions .atw-btn:disabled {
+.quiz-actions .button:disabled {
   opacity: .6;
   cursor: not-allowed;
 }
@@ -379,16 +379,16 @@
   width: 100%;
 }
 
-.results-actions .atw-btn {
+.results-actions .button {
   width: 100%;
 }
 
-.results-actions .atw-btn-secondary {
+.results-actions .button-secondary {
   background-color: transparent;
   border-color: var(--color-accent);
   color: var(--color-accent);
 }
 
-.results-actions .atw-btn-secondary:hover {
+.results-actions .button-secondary:hover {
   background-color: var(--color-background);
 }

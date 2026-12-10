@@ -26,7 +26,7 @@
     padding: 0 var(--spacing-xl) var(--spacing-xl);
   }
 
-  .dialog-footer .atw-btn {
+  .dialog-footer .button {
     width: auto;
     min-width: 140px;
   }
