@@ -16,7 +16,7 @@
     justify-content: center;
   }
 
-  .hero-actions .button {
+  .hero-actions .action-link {
     width: auto;
     max-width: none;
   }
@@ -62,7 +62,7 @@
     font-size: 1.25rem;
   }
 
-  .continent-card .button {
+  .continent-card .action-link {
     margin-top: auto;
   }
   .quiz-icon {

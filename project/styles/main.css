@@ -186,7 +186,7 @@ button {
   font-weight: 600;
 }
 
-.button {
+.action-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -201,27 +201,27 @@ button {
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.button-primary {
+.action-link-primary {
   background-color: var(--color-accent);
   color: var(--color-surface);
 }
 
-.button-primary:hover {
+.action-link-primary:hover {
   background-color: var(--color-accent-hover);
 }
 
-.button-outline {
+.action-link-outline {
   background-color: transparent;
   border-color: var(--color-surface);
   color: var(--color-surface);
 }
 
-.button-outline:hover {
+.action-link-outline:hover {
   background-color: var(--color-surface);
   color: var(--color-primary);
 }
 
-.button:focus-visible {
+.action-link:focus-visible {
   outline: 3px solid currentColor;
   outline-offset: 4px;
 }

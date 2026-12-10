@@ -325,7 +325,7 @@
   padding: 0 var(--spacing-lg) var(--spacing-lg);
 }
 
-.dialog-footer .button {
+.dialog-footer .action-link {
   width: 100%;
 }
 

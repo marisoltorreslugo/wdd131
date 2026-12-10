@@ -55,7 +55,7 @@
   gap: var(--spacing-md);
 }
 
-.hero-actions .button {
+.hero-actions .action-link {
   width: 100%;
   max-width: 260px;
 }
@@ -178,7 +178,7 @@
   font-size: .875rem;
 }
 
-.country-card .button {
+.country-card .action-link {
   width: 100%;
   margin-top: auto;
   padding: var(--spacing-sm);
